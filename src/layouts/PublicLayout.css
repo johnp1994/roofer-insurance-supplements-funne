@@ -1,0 +1,59 @@
+/* Public Layout Styles */
+
+.public-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.public-header {
+    padding: var(--space-md) var(--space-lg);
+    border-bottom: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+}
+
+.public-logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.public-logo-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--accent-primary), #8b5cf6);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.public-main {
+    flex: 1;
+    padding: var(--space-lg);
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.public-footer {
+    padding: var(--space-lg);
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+    .public-main {
+        padding: var(--space-md);
+    }
+
+    .public-header {
+        padding: var(--space-sm) var(--space-md);
+    }
+}

@@ -1,0 +1,196 @@
+/* Crew Upload Page Styles */
+
+.crew-upload {
+    padding-bottom: calc(100px + var(--space-lg));
+}
+
+/* Job Info Header */
+.job-info {
+    margin-bottom: var(--space-lg);
+}
+
+.job-info h2 {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-md);
+}
+
+.job-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+}
+
+.detail-item svg {
+    color: var(--accent-primary);
+    flex-shrink: 0;
+}
+
+/* Instructions */
+.upload-instructions {
+    margin-bottom: var(--space-lg);
+}
+
+.upload-instructions p {
+    font-size: 0.9375rem;
+    color: var(--text-muted);
+}
+
+/* Upload Form */
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.upload-sections {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Error State */
+.upload-error {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: var(--radius-md);
+    color: var(--accent-danger);
+    font-size: 0.875rem;
+}
+
+/* Submit Section - Fixed at bottom on mobile */
+.submit-section {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+    border-radius: 0;
+    z-index: 50;
+}
+
+.submit-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.photo-count {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.submit-btn {
+    flex-shrink: 0;
+}
+
+.spinning {
+    animation: spin 1s linear infinite;
+}
+
+/* Error/Complete States */
+.crew-upload-error,
+.crew-upload-complete,
+.crew-upload-success {
+    display: flex;
+    justify-content: center;
+    padding: var(--space-2xl) var(--space-md);
+}
+
+.error-card,
+.complete-card,
+.success-card {
+    max-width: 400px;
+    text-align: center;
+    padding: var(--space-2xl);
+}
+
+.error-icon {
+    color: var(--accent-danger);
+    margin-bottom: var(--space-lg);
+}
+
+.success-icon {
+    color: var(--accent-success);
+    margin-bottom: var(--space-lg);
+}
+
+.error-card h2,
+.complete-card h2,
+.success-card h2 {
+    margin-bottom: var(--space-md);
+}
+
+/* Success Animation */
+.success-animation {
+    width: 100px;
+    height: 100px;
+    background: rgba(16, 185, 129, 0.2);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--space-lg);
+    color: var(--accent-success);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.success-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--border-color);
+}
+
+.summary-count {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent-success);
+}
+
+/* Desktop: Inline submit section */
+@media (min-width: 769px) {
+    .crew-upload {
+        padding-bottom: var(--space-lg);
+    }
+
+    .submit-section {
+        position: relative;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-color);
+    }
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+    .submit-section {
+        padding: var(--space-md);
+    }
+
+    .submit-btn {
+        flex: 1;
+    }
+
+    .submit-info {
+        display: none;
+    }
+}

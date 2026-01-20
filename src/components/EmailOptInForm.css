@@ -1,0 +1,143 @@
+/* Email Opt-In Form - Compact Dark Theme */
+
+.email-form {
+    display: flex;
+    gap: 0.4rem;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.email-form.hero {
+    justify-content: center;
+}
+
+.email-form input {
+    flex: 1;
+    padding: 0.7rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    transition: all 0.2s ease;
+    min-width: 180px;
+}
+
+.email-form input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.email-form input:focus {
+    outline: none;
+    border-color: rgba(139, 92, 246, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.email-form button {
+    padding: 0.7rem 1.25rem;
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.email-form button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.35);
+}
+
+.email-form button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.email-form button .arrow {
+    transition: transform 0.2s ease;
+}
+
+.email-form button:hover .arrow {
+    transform: translateX(2px);
+}
+
+/* Error State */
+.email-form.error input {
+    border-color: #ef4444;
+}
+
+.form-error {
+    color: #f87171;
+    font-size: 0.75rem;
+    margin-top: 0.4rem;
+    text-align: center;
+}
+
+/* Success State */
+.form-success {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.25);
+    border-radius: 8px;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.success-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.6rem;
+    font-size: 1.1rem;
+    color: white;
+}
+
+.form-success p {
+    color: #4ade80;
+    font-weight: 500;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+/* Modal Variant */
+.email-form.modal {
+    flex-direction: column;
+}
+
+.email-form.modal input {
+    width: 100%;
+}
+
+.email-form.modal button {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .email-form {
+        flex-direction: column;
+        max-width: 300px;
+    }
+
+    .email-form input,
+    .email-form button {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .email-form button {
+        justify-content: center;
+    }
+}

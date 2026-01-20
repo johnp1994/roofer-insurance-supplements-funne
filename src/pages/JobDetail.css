@@ -1,0 +1,243 @@
+/* Job Detail Styles */
+
+.job-detail {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.job-not-found {
+    max-width: 400px;
+    margin: var(--space-2xl) auto;
+    text-align: center;
+}
+
+.job-not-found h2 {
+    margin-bottom: var(--space-sm);
+}
+
+.job-not-found p {
+    margin-bottom: var(--space-lg);
+}
+
+.job-detail-header {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.job-detail-icon {
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, var(--accent-primary), #8b5cf6);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: var(--shadow-glow);
+    flex-shrink: 0;
+}
+
+.job-detail-title {
+    flex: 1;
+}
+
+.job-detail-title h1 {
+    margin-bottom: var(--space-sm);
+}
+
+.badge-lg {
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.8125rem;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.status-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+/* Grid Layout */
+.job-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+}
+
+.job-detail-grid .card h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+/* Job Info Card */
+.job-info-card {
+    grid-column: 1 / 2;
+}
+
+.info-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.info-item {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.info-icon {
+    color: var(--accent-primary);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.info-item>div {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.info-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.info-value {
+    color: var(--text-primary);
+}
+
+/* Crew Link Card */
+.crew-link-card {
+    grid-column: 2 / 3;
+}
+
+.crew-link-card>p {
+    margin-bottom: var(--space-md);
+    font-size: 0.875rem;
+}
+
+.link-container {
+    display: flex;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+.link-input {
+    flex: 1;
+    font-size: 0.8125rem;
+    font-family: var(--font-mono);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.copy-btn {
+    flex-shrink: 0;
+    min-width: 100px;
+}
+
+.open-link-btn {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Downloads Card */
+.downloads-card {
+    grid-column: 1 / -1;
+}
+
+.download-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-md);
+}
+
+.download-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-lg);
+    height: auto;
+}
+
+.download-btn svg:first-child {
+    margin-bottom: var(--space-sm);
+}
+
+.download-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.download-info span:first-child {
+    font-weight: 600;
+}
+
+.download-type {
+    font-size: 0.8125rem;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.downloads-pending {
+    text-align: center;
+    padding: var(--space-xl);
+}
+
+.pending-icon {
+    width: 72px;
+    height: 72px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--space-md);
+    color: var(--text-muted);
+}
+
+.downloads-pending p {
+    color: var(--text-muted);
+}
+
+/* Spinning animation */
+.spinning {
+    animation: spin 1s linear infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .job-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .job-info-card,
+    .crew-link-card,
+    .downloads-card {
+        grid-column: 1;
+    }
+
+    .job-detail-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .link-container {
+        flex-direction: column;
+    }
+
+    .copy-btn {
+        width: 100%;
+    }
+}
